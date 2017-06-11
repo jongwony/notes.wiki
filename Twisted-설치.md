@@ -81,7 +81,13 @@ reactor.run()
 ```
 ###### client.py
 
-`Factory` 클래스는 *abstract method*로 구현된 듯하다.
+`Factory` 클래스는 *interface*로 구현되었습니다. `protocol.py`를 참조하시길 바랍니다.
+
+```python
+from zope.interface import implementer
+```
+###### protocol.py
+
 
 ---
 
